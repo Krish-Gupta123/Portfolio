@@ -58,8 +58,8 @@ Then visit `http://localhost:8000`.
 ## Contact
 
 - **Email**: krishrgupta5@gmail.com
-- **GitHub**: [github.com/Krish-gupta123](https://github.com/Krish-gupta123/)
-- **LeetCode**: [leetcode.com/krish_11gupta](https://leetcode.com/krish_11gupta)
+- **GitHub**: [github.com/Krish-Gupta123](https://github.com/Krish-Gupta123)
+- **LeetCode**: [leetcode.com/u/Krish_11Gupta/](https://leetcode.com/u/Krish_11Gupta/)
 
 ---
 

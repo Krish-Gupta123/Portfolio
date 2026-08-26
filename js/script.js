@@ -110,7 +110,7 @@ animParticles();
 // TYPED TEXT ANIMATION
 function initTyped() {
     new Typed('#typed', {
-        strings: ['Full Stack Developer.', 'MERN Stack Engineer.', 'Problem Solver.', 'DSA Enthusiast.', 'Tech Learner.'],
+        strings: ['Full Stack Developer.', 'MERN Stack Engineer.', 'AI / LLM Builder.', 'Problem Solver.', 'DSA Enthusiast.'],
         typeSpeed: 60, backSpeed: 30, loop: true, backDelay: 1800
     });
 }
